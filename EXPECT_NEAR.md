@@ -15,7 +15,7 @@ EXPECT_NEAR tests two variables and checks if they are within a small difference
 
 `var2` = some other value
 
-`max_difference` = a value which "encloses" `var1` and `var2`
+`max_difference` = a value which represents the `max_difference` between `var1` and `var2`
 
 #### Example inputs:
 `var1` = 13.5
