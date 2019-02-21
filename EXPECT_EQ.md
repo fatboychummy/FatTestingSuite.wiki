@@ -12,9 +12,12 @@ EXPECT_EQ checks if the two inputs are "equal" and passed if they are, fails if 
 }
 ```
 `var1` is any value
+
 `var2` is any value
 
 #### Example inputs:
 `var1` = some function which returns the value `51`
+
 `var2` = `51`
+
 The above would check if 51 == 51, and if so, return it, otherwise it returns false.
