@@ -21,3 +21,5 @@ EXPECT_EQ checks if the two inputs are "equal" and passed if they are, fails if 
 `var2` = `51`
 
 The above would check if 51 == 51, and if so, return it, otherwise it returns false.
+
+[Go back](Tests Index)
