@@ -29,3 +29,7 @@ end
 `...` = 5, 15
 
 EXPECT_ANY_THROW will run the function with it's inputs, then check if the function throws ANY error at all.
+
+***
+
+[Go back](Tests-Index)
