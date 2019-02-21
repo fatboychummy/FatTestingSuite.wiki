@@ -1,1 +1,3 @@
-Welcome to the FatTestingSuite wiki!
+# [[Tests Index]]
+
+# [[Extras]]
