@@ -27,3 +27,7 @@ end
 `...` = 5, 15
 
 The above would input `...` into `func`, like so: `func(...) --> func(5, 15)`, then run the function, and check if there was an error thrown.  In this case there would be none, and the test would pass.
+
+***
+
+[Go back](Tests-Index)
