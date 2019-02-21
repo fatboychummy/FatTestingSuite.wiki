@@ -1,3 +1,17 @@
 # All test functions are seen below
 
-[test](/EXPECT_ANY_THROW)
+[[EXPECT_EQ]]
+
+[[EXPECT_NEAR]]
+
+[[EXPECT_ANY_THROW]]
+
+[[EXPECT_THROW]]
+
+[[EXPECT_NOTHROW]]
+
+[[PASS]]
+
+[[FAIL]]
+
+[[ERR]]
