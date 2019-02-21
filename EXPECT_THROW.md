@@ -1,5 +1,7 @@
 # Usage:
-EXPECT_THROW expects two variables (hard-coded, or not).
+EXPECT_THROW expects a function, an error, and the function inputs
+
+EXPECT_THROW runs the function, then checks if the error it produces matches the error inputted.
 
 ### Example:
 ```
