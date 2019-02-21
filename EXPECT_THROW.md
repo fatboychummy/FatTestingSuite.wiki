@@ -40,3 +40,7 @@ The above would run the function inputted to `func`, like so:
 `func(...)`, which would resolve to `func(5, 15)`
 
 Then, it will listen for errors, and compare the error to `expected_error`.
+
+***
+
+[Go back](Tests-Index)
