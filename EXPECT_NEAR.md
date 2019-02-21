@@ -12,6 +12,7 @@ EXPECT_NEAR tests two variables and checks if they are within a small difference
 }
 ```
 `var1` = some value
+
 `var2` = some other value
 
 `max_difference` = a value which "encloses" `var1` and `var2`
