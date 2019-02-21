@@ -1,6 +1,8 @@
 # Usage:
 EXPECT_EQ expects two variables (hard-coded, or not).
 
+EXPECT_EQ checks if the two inputs are "equal" and passed if they are, fails if not.
+
 ### Example:
 ```
 {
@@ -9,7 +11,8 @@ EXPECT_EQ expects two variables (hard-coded, or not).
   }
 }
 ```
-where var1 and var2 are tested for "equality"
+`var1` is any value
+`var2` is any value
 
 #### Example inputs:
 `var1` = some function which returns the value `51`
