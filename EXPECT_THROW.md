@@ -7,7 +7,7 @@ EXPECT_THROW runs the function, then checks if the error it produces matches the
 ```
 {
   section = {
-    test = {EXPECT_EQ,func,expected_error,...}
+    test = {EXPECT_THROW,func,expected_error,...}
   }
 }
 ```
